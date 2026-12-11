@@ -51,3 +51,11 @@ For this project, we selected only the **audio-only speech** subset (`03-01-*`),
   - **1,435 mono files:** 1D vector of shape `(num_samples,)` (roughly 141,000 to 253,000 samples depending on clip duration).
   - **5 stereo files:** 2D array of shape `(num_samples, 2)` (two channels, which can be averaged to mono).
 - **Sample values:** Each point in the vector is a **signed 16-bit PCM integer** ranging from `-32,768` to `32,767`, representing the sound wave's amplitude (air pressure displacement) at that instant (`0` represents equilibrium/silence; positive and negative values represent pressure compression and rarefaction). When loaded with libraries such as `librosa`, these integers are typically normalized to floating-point values in `[-1.0, 1.0]`.
+
+## Project Tasks
+
+- [ ] Load and preprocess the dataset (mono conversion, normalization, silence trimming)
+- [x] Exploratory data analysis (EDA)
+- [ ] Extract features in the time domain and frequency domain
+- [ ] Fit a classifier or clustering algorithm
+- [ ] Interpret the results and iterate
