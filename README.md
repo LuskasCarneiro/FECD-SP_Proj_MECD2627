@@ -1,6 +1,6 @@
 # Speech Emotion Recognition Using Time and Frequency Domain Features
 
-Signal Processing project for the **Fundamentals of Engineering and Data Science** course (FEUP — MECD), investigating whether human emotions can be classified from speech signals using time-domain and frequency-domain features.
+Signal Processing project for the **Fundamentals of Engineering and Data Science** course (FEUP | MECD), investigating whether human emotions can be classified from speech signals using time-domain and frequency-domain features.
 
 ## Participants
 - Alexandre Tomás Lusquinhos Fernandes Moreira Carneiro - `202107858`
@@ -54,8 +54,8 @@ For this project, we selected only the **audio-only speech** subset (`03-01-*`),
 
 ## Project Tasks
 
-- [ ] Load and preprocess the dataset (mono conversion, normalization, silence trimming)
+- [x] Load and preprocess the dataset (mono conversion, normalization, silence trimming)
 - [x] Exploratory data analysis (EDA)
-- [ ] Extract features in the time domain and frequency domain
+- [x] Extract features in the time domain and frequency domain
 - [ ] Fit a classifier or clustering algorithm
 - [ ] Interpret the results and iterate
