@@ -57,5 +57,5 @@ For this project, we selected only the **audio-only speech** subset (`03-01-*`),
 - [x] Load and preprocess the dataset (mono conversion, normalization, silence trimming)
 - [x] Exploratory data analysis (EDA)
 - [x] Extract features in the time domain and frequency domain
-- [ ] Fit a classifier or clustering algorithm
+- [x] Fit a classifier or clustering algorithm
 - [ ] Interpret the results and iterate
