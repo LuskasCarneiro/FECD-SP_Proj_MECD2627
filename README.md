@@ -58,4 +58,15 @@ For this project, we selected only the **audio-only speech** subset (`03-01-*`),
 - [x] Exploratory data analysis (EDA)
 - [x] Extract features in the time domain and frequency domain
 - [x] Fit a classifier or clustering algorithm
-- [ ] Interpret the results and iterate
+- [x] Interpret the results and iterate
+
+## Reproducibility
+
+Repository:
+https://github.com/LuskasCarneiro/FECD-SP_Proj_MECD2627
+
+1. Clone the GitHub repository.
+2. Install the required Python libraries:
+   pip install numpy pandas scipy matplotlib seaborn librosa scikit-learn jupyter
+3. Open report_v1.ipynb from the repository root.
+4. Run all cells in order.
